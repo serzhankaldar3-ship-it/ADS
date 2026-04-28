@@ -32,10 +32,7 @@ I ran several tests using arrays of different sizes. All times are recorded in *
 ---
 
 ##   4.Screenshots
-Below is the output from my IntelliJ IDEA console:
 
-*(Insert your screenshots here)*
-`![Console Output](images/output_screenshot.png)`
 
 ---
 
